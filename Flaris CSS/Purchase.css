@@ -1,0 +1,278 @@
+/* ################################## Page1 ################################## */
+.page1_1{
+    background-image: url(https://flaris.pl/wp-content/uploads/2022/07/Flaris_PURCHASE2-min.jpg);
+    height: 119.5vh;
+}
+.page1_1 .page1_1_description h1{
+    font-size: 29px;
+}
+.page1_1 .page1_1_description h1 i{
+    font-size: 15px;
+}
+/* ################################## Page2 ################################## */
+.page1_2{
+    background: none;
+    height: 410.5vh;
+    width: 100%;
+}
+.page1_2 h1{
+    font-size: 29px;
+    font-weight: 700;
+    margin-top: 5%;
+}
+.page1_2 p{
+    margin-top: 5px;
+}
+.page1_2 .discription_area{
+    width: 100%;
+}
+.imagebox , .imagebox2 , .imagebox3 , .imagebox4{
+    width: 58.8%;
+    height: 86.7%;
+    object-fit: cover;
+    background-position: center;
+    background-size: cover;
+}
+.textbox , .textbox2 , .textbox3 , .textbox4{
+    padding-top: 7%;
+    padding-left: 4%;
+    width: 38.2%;
+    border: 1px solid #CCCCCC;
+}
+.textbox h1 , .textbox2 h1 , .textbox3 h1 , .textbox4 h1{
+    text-align: left;
+    text-transform: none;
+    font-weight: 750;
+    font-size: 22px;
+    letter-spacing: -1px;
+    margin-left: 0px;
+}
+.textbox p , .textbox2 p , .textbox3 p , .textbox4 p{
+    text-align: left;
+    width: 89%;
+    line-height: 30px;
+    margin-top: 15px;
+    margin-left: 0px;
+}
+
+.discription_area1{
+    height: 95vh;
+}
+.discription_area2{
+    height: 82.3vh;
+    margin-top: 50px;
+}
+.discription_area3{
+    height: 68vh;
+    margin-top: 50px;
+}
+.discription_area4{
+    height: 84vh;
+    margin-top: 50px;
+}
+.imagebox{
+    background-image: url(https://flaris.pl/wp-content/uploads/2022/07/290611577_139287222101890_6790155899189441362_n.jpg);
+    float: left;
+}
+.imagebox2{
+    background-image: url(https://flaris.pl/wp-content/uploads/2022/07/292156281_1149526388938148_35375259042819739_n-1.jpg);
+    height: 100%;
+    float: right;
+}
+.imagebox3{
+    background-image: url(https://flaris.pl/wp-content/uploads/2019/01/nasza_historia.jpg);
+    height: 100%;
+    float: left;
+}
+.imagebox4{
+    background-image: url(https://flaris.pl/wp-content/uploads/2019/01/zalety_wygoda.jpg);
+    height: 100%;
+    float: right;
+}
+.textbox{
+    height: 100%;
+    float: right;
+}
+.textbox2{
+    float: left;
+}
+.textbox3{
+    height: 100%;
+    float: right;
+}
+.textbox4{
+    height: 100%;
+    float: left;
+}
+/* ################################## Page3 ################################## */
+.page12{
+    width: 100%;
+    height: 150vh;
+}
+.page12 .page12_discription img{
+    object-fit: cover;
+    background-position: center;
+    background-size: cover;
+    float: left;
+    width: 40%;
+    height: 92.5%;
+}
+.page12_textbox h1{
+    font-size: 29px;
+}
+.page12_textbox h2{
+    margin-top: 25px;
+    margin-left: 10px;
+}
+.page12_textbox h1 i{
+    font-size: 14px;
+}
+.page12_textbox{
+    height: 80%;
+    width: 50%;
+    margin: auto;
+    margin-right: 3.7%;
+    float: right;
+}
+.page12_textbox .button2{
+    width: 20px;
+    height: 20px;
+    margin-left: 2%;
+    margin-top: 4px;
+    cursor: pointer;
+}
+.radio_button{
+    display: inline;
+}
+.radio_button h3{
+    display: inline;
+    font-size: 20px;
+}
+.text_boxes{
+    padding: 10px 10px;
+    width: 97.5%;
+    height: 20%;
+    border: 1px solid #CCCCCC;
+}
+.drop_down{
+    display: inline-block;
+    vertical-align: top;
+    margin-left: 1.5%;
+    width: 97.5%;
+    height: 50px;
+    margin-top: 10px;
+    padding: 16px;
+}
+.page12_textbox .input_area2{
+    display: inline-block;
+    vertical-align: top;
+    width: 300px;
+    height: 54px;
+    padding: 0px 10px;
+    border: 1px solid #CCCCCC;
+}
+/* ################################## Page4 ################################## */
+.page3_3{
+    width: 100%;
+    height: 64.5vh;
+    background-color: #1E1E1E;
+    background-image: url(https://flaris.pl/wp-content/uploads/2018/09/enface-4.png);
+    object-fit: cover;
+    background-position: center;
+    background-position: left;
+    background-repeat: no-repeat;
+    padding: 0.01px;
+}
+.discription_box3_3{
+    width: 36%;
+    height: 79%;
+    margin-left: 52%;
+}
+.discription_box3_3 h1 , .discription_box3_4 h1 , .discription_box3_5 h1{
+    margin-top: 10%;
+    font-size: 26px;
+}
+.discription_box3_3 h1 i , .discription_box3_4 h1 i , .discription_box3_5 h1 i{
+    font-size: 15px;
+    margin-right: 10px;
+}
+.discription_box3_3 p , .discription_box3_4 p , .discription_box3_5 p{
+    text-align: left;
+    line-height: 24px;
+    width: 100%;
+    margin-top: 10%;
+    margin-left: 18px;
+    font-size: 16px;
+}
+.page3_3 .button4_1 , .page3_5 .button4_1{
+    margin-left: 63%;
+    margin-top: -4%;
+}
+/* ################################## Page5 ################################## */
+.page3_4{
+    width: 100%;
+    height: 64.5vh;
+    background-color: #1E1E1E;
+    padding: 0.01px;
+}
+.discription_box3_4{
+    width: 37%;
+    height: 68%;
+    margin-left: 11%;
+    margin-top: 4%;
+}
+.discription_box3_4 h1{
+    margin-top: 10px;
+    text-align: center;
+}
+.discription_box3_4 p{
+    margin-left: 0px;
+    text-align: left;
+}
+.page3_4 .button4_1{
+    margin-left: 20%;
+    margin-top: 0%;
+}
+.page3_4_image img{
+    width: 37%;
+    height: 80;
+    /* object-fit: cover; */
+    /* background-size: cover; */
+    background-position: bottom;
+    background-repeat: no-repeat;
+    margin-top: -70%;
+    margin-left: 52%;
+}
+/* ################################## Page5 ################################## */
+.page3_5{
+    width: 100%;
+    height: 80vh;
+    background-color: #1E1E1E;
+    padding: 0.01px;
+}
+.discription_box3_5{
+    width: 36%;
+    height: 79%;
+    display: inline-block;
+    vertical-align: top;
+    margin-right: 8%;
+}
+.page3_5_image{
+    margin-top: 1.7%;
+    width: 55%;
+    height: 90%;
+    display: inline-block;
+    vertical-align: top;
+    background-image: url(https://flaris.pl/wp-content/uploads/2019/01/wynajem.png);
+    object-fit: cover;
+    background-size: cover;
+    background-position: top;
+    background-repeat: no-repeat;
+}
+.discription_box3_5 .second_line{
+    margin-top: 0px;
+    font-size: 16px;
+}
+.page3_5 .button3_5{
+    margin-top: -6%;
+}

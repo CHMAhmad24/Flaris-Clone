@@ -1,0 +1,747 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4U/M7pSPA/gEUZQqv1cwx4OnYxTxve5UMg5GT6L4JJg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+<style>
+     *{
+        padding: 0;
+        margin: 0;
+        box-sizing: border-box;
+    }
+    .header{
+        width: 100%;
+        height: 16vh;
+        background-color: black;
+        position: fixed;
+    }
+    .header-logo{
+        width: 10%;
+        height: 6vh; 
+        margin-left: 5%;
+        margin-top: 6vh;
+        background-image: url(https://flaris.pl/wp-content/uploads/2022/06/logoFlarisSVG.svg);
+        background-repeat: no-repeat;
+        display: inline-block;
+    }
+    .nav-bar-item{
+        width: 70%;
+        margin-top: -6vh;
+        margin-left: 24%;
+    }
+    .nav-bar-item li a{
+        display: inline-block;
+        vertical-align: top;
+        text-decoration: none;
+        color: white; 
+    }
+    ul li{
+        display: inline-block;
+        margin-left: 2%;
+    }
+    .icon{
+        color: white;
+        width: 10%;
+        margin-left: 87%;
+        margin-top: -2vh;
+    }
+    .icon i{
+        margin-left: 5%;
+    }
+    .flag{
+        width: 1.9%;
+        height: 4vh;
+        background-image: url(https://flaris.pl/wp-content/uploads/2022/07/iconPLflag-03.svg);
+        margin-left: 96%;
+        margin-top: -3.4vh;
+    }
+    .purchase{
+        width: 100%;
+        height: 117vh;
+        background-image: url(https://flaris.pl/wp-content/uploads/2022/07/Flaris_PURCHASE2-min.jpg);
+        background-position: bottom;
+        background-size: cover;
+        padding: 1px;
+    }
+    .purchase h1{
+        color: #00AAFF;
+        margin-top: 23vh;
+        text-align: center;
+        font-family: sans-serif;
+    }
+    .purchase p{
+        color: white;
+        text-align: center;
+        margin-top: 3vh;
+        font-size: 45px;
+        font-family: sans-serif;
+    }
+    .flight{
+        width: 100%;
+        height: 115vh;
+        padding: 1px;
+    }
+    .flight h1{
+        text-align: center;
+        margin-top: 5vh;
+    }
+    .flight p{
+        width: 45%;
+        text-align: center;
+        margin-left: 27%;
+        font-size: 15px;
+        margin-top: 3vh;
+    }
+    .pic1{
+        width: 60%;
+        height: 85vh;
+        background-image: url(https://flaris.pl/wp-content/uploads/2022/07/290611577_139287222101890_6790155899189441362_n.jpg);
+        background-size: cover;
+        margin-top: 5vh;
+    }
+    .text{
+        width: 37%;
+        height: 87vh;
+        border: 1px solid;
+        margin-left: 63%;
+        margin-top: -85vh;
+    }
+    .text h3{
+        font-size: 30px;
+        margin-left: 8%;
+        margin-top: 15vh;
+    }
+    .text2{
+        width: 80%;
+        height: 50vh;
+        margin-left: 8%;
+        margin-top: 5vh;
+    }
+    .big_box{
+        width: 100%;
+        height: 90vh;
+        padding: 1px;
+    }
+    .sml_box{
+        width: 33%;
+        height: 40vh;
+        border: 1px solid;
+        margin-top: 2vh;
+    }
+    .sml_box h3{
+        color: #333333;
+        margin-left: 5%;
+        margin-top: 10vh;
+        font-size: 23px;
+    }
+    .sml_box p{
+        color: #515254;
+        width: 85%;
+        margin-left: 5%;
+        margin-top: 4vh;
+    }
+    .sml_box2{
+        width: 63.1%;
+        height: 85vh;
+        margin-left: 37%;
+        margin-top: -40vh;
+        background-image: url(https://flaris.pl/wp-content/uploads/2022/07/292156281_1149526388938148_35375259042819739_n-1.jpg);
+        background-size: cover;
+    }
+    .big_box2{
+        width: 100%;
+        height: 65vh;
+        padding: 1px;
+    }
+    .sml_box3{
+        width: 50%;
+        height: 55vh;
+        background-image: url(https://flaris.pl/wp-content/uploads/2019/01/nasza_historia.jpg);
+        background-size: cover;
+        background-position: top;
+        margin-top: 2vh;
+    }
+    .sml_box4{
+        width: 40%;
+        height: 55vh;
+        border: 1px solid;
+        margin-top: -55vh;
+        margin-left: 60%;
+    }
+    .sml_box4 h3{
+        font-size: 30px;
+        color: #333333;
+        margin-left: 5%;
+        margin-top: 10vh;
+    }
+    .sml_box4 p{
+        color: #515254;
+        width: 70%;
+        font-size: 18px;
+        margin-left: 5%;
+        margin-top: 3vh;
+    }
+    .big_box3{
+        width: 100%;
+        height: 70vh;
+    }
+    .sml_box5{
+        width: 40%;
+        height: 60vh;
+        border: 1px solid;
+        margin-top: 3vh;
+        margin-left: 1%;
+    }
+    .sml_box5 p{
+        color: #515254;
+        width: 80%;
+        font-size: 18px;
+        margin-left: 5%;
+        margin-top: 3vh;
+    }
+    .sml_box5 h3{
+        font-size: 30px;
+        color: #333333;
+        margin-left: 5%;
+        margin-top: 10vh;
+    }
+    .sml_box6{
+        width: 50%;
+        height: 60vh;
+        background-image: url(https://flaris.pl/wp-content/uploads/2019/01/zalety_wygoda.jpg);
+        background-size: cover;
+        background-position: top;
+        margin-left: 50%;
+        margin-top: -60vh;
+    }
+    .big_box4{
+        width: 100%;
+        height: 220vh;
+        background-color: black;
+        border: 1px solid;
+    }
+    .sml_box8{
+        width: 51%;
+        height: 60vh;
+        background-image: url(https://flaris.pl/wp-content/uploads/2018/09/enface-4.png);
+        background-position: left;
+    }
+    .sml_box9{
+        width: 45%;
+        height: 70vh;
+        margin-top: -60vh;
+        margin-left: 51%;
+    }
+    .sml_box9 h1{
+        color: white;
+        margin-left: 5%;
+        margin-top: 10vh;
+    }
+    .sml_box9 p{
+        width: 80%;
+        color: white;
+        margin-left: 5%;
+        margin-top: 8vh;
+        font-size: 18px;
+    }
+    .learn{
+        width: 30%;
+        height: 10vh;
+        border: 1px solid #00AAFF;
+        margin-top: 10vh;
+        margin-left: 35%;
+        text-align: center;
+        display: inline-block;
+    }
+    .learn a{
+        color: #00AAFF;
+        text-decoration: none;
+        display: inline-block;
+        vertical-align: top;
+        margin-top: 3vh;
+    }
+    .sml_box10{
+        width: 45%;
+        height: 70vh;
+        margin-top: -10vh;
+    }
+    .sml_box10 h1{
+        color: white;
+        text-align: center;
+        margin-top: 10vh;
+    }
+    .sml_box10 p{
+        width: 85%;
+        color: white;
+        margin-left: 15%;
+        margin-top: 8vh;
+        font-size: 20px;
+    }
+    .more{
+        width: 30%;
+        height: 10vh;
+        border: 1px solid #00AAFF;
+        margin-top: 10vh;
+        margin-left: 35%;
+        text-align: center;
+        display: inline-block;
+    }
+    .more a{
+        color: #00AAFF;
+        text-decoration: none;
+        display: inline-block;
+        vertical-align: top;
+        margin-top: 3vh;
+    }
+    .picture3{
+        width: 30%;
+        height: 32vh;
+        background-image: url(https://flaris.pl/wp-content/uploads/2019/01/leasing.png);
+        background-size: cover;
+        margin-left: 60%;
+        margin-top: -70vh;
+    }
+    .picture4{
+        width: 45%;
+        height: 80vh;
+        background-image: url(http://flaris.pl/wp-content/uploads/2019/01/wynajem.png);
+        background-size: cover;
+        background-position: left;
+        margin-top: 30vh;
+    }
+    .sml_box11{
+        width: 50%;
+        height: 50vh;
+        margin-top: -80vh;
+        margin-left: 50%;
+    }
+    .sml_box11 h1{
+        color: white;
+    }
+    .sml_box11 p{
+        color: white;
+        width: 67%;
+        font-size: 18px;
+        margin-top: 8vh;
+    }
+    .lmore{
+        width: 30%;
+        height: 10vh;
+        border: 1px solid #00AAFF;
+        margin-top: 20vh;
+        margin-left: 25%;
+        text-align: center;
+        display: inline-block;
+    }
+    .lmore a{
+        color: #00AAFF;
+        text-decoration: none;
+        display: inline-block;
+        vertical-align: top;
+        margin-top: 3vh;
+    }
+    .big_box5{
+        width: 100%;
+        height: 150vh;
+        border: 1px solid;
+    }
+    .sml_box7{
+        width: 40%;
+        height: 120vh;
+        background-image: url(https://flaris.pl/wp-content/uploads/2019/01/masz_pytania_filtr.jpg);
+        background-size: cover;
+        border: 1px solid;
+    }
+    .big_box5 h2{
+        text-align: center;
+        margin-left: 15%;
+        margin-top: -110vh;
+        color: #4c4c4c;
+        font-size: 30px;
+    }
+    .first{
+        width: 20%;
+        height: 10vh;
+        border: 1px solid;
+        margin-left: 46%;
+        margin-top: 10vh;
+        padding-left: 2%;
+    }
+    .mail{
+        width: 20%;
+        height: 10vh;
+        border: 1px solid;
+        margin-left: 1%;
+        padding-left: 2%;
+    }
+    .last{
+        width: 20%;
+        height: 10vh;
+        border: 1px solid;
+        margin-left: 46%;
+        margin-top: 3vh;
+        padding-left: 2%;
+    }
+    .number{
+        width: 20%;
+        height: 10vh;
+        border: 1px solid;
+        padding-left: 2%;
+        margin-left: 1%;
+    }
+    .sml11{
+        width: 41%;
+        height: 13vh;
+        margin-top: 2vh;
+        margin-left: 46%;
+    }
+    .mark{
+        margin-top: 2vh;
+        display: block;
+    }
+    .mark1 p{
+        margin-left: 3%;
+        margin-top: -2.5vh;
+    }
+    .mark2{
+        display: block;
+        margin-top: 1vh;
+    }
+    .mark3 p{
+        margin-left: 3%;
+        margin-top: -2.5vh;
+    }
+    .qualification{
+        width: 42%;
+        height: 30vh;
+        border: 1px solid;
+        margin-top: 2vh;
+        margin-left: 46%;
+        padding-left: 3%;
+    }
+    .like{
+        width: 42%;
+        height: 5vh;
+        margin-top: 3vh;
+        margin-left: 46%;
+    }
+    .intrested{
+        width: 42%;
+        height: 5vh;
+        margin-top: 3vh;
+        margin-left: 46%;
+    }
+    .sml15{
+        width: 42%;
+        height: 36Vh;
+        margin-left: 46%;
+    }
+    .yours1{
+        width: 100%;
+        height: 20vh;
+        margin-top: 1vh;
+        padding-left: 2%;;
+    }
+    .button5{
+        width: 20%;
+        height: 10vh;
+        vertical-align: top;
+        margin-top: 1vh;
+        margin-left: 80%;
+        cursor: pointer;
+    }
+    .button5:hover{
+        margin-left: 70%;
+        width: 30%;
+        opacity: 0px;
+    }
+    .contact{
+            width: 100%;
+            height: 75vh;
+            background-color: blue;
+            padding: 1px;
+        }
+        .row1{
+            width: 10%;
+            height: 30vh;
+            margin-left: 10%;
+            margin-top: 13vh;
+        }
+        .row1 h1{
+            color: white;
+            font-size: 20px;
+        }
+        .row1 ul{
+            margin-top: 4vh;
+        }
+        .row1 li{
+            color: white;
+            margin-top: 2vh;
+        }
+        .row2{
+            width: 10%;
+            height: 30vh;
+            margin-left: 23%;
+            margin-top: -30vh;
+        }
+        .row2 h1{
+            color: white;
+            font-size: 20px;
+        }
+        .row2 ul{
+            margin-top: 4vh;
+        }
+        .row2 li{
+            color: white;
+            margin-top: 2vh;
+        }
+        .row3{
+            width: 10%;
+            height: 30vh;
+            margin-left: 35%;
+            margin-top: -30vh;
+        }
+        .row3 h1{
+            color: white;
+            font-size: 20px;
+        }
+        .row3 ul{
+            margin-top: 6vh;
+        }
+        .row3 li{
+            color: white;
+            display: block;
+            margin-top: 2vh;
+        }
+        .big-box{
+           width: 30%;
+           height: 50vh;
+           margin-left: 53%;
+           margin-top: -30vh;
+        }
+        .contact h3{
+            color: white;
+            font-size: 25px;
+        }
+        .email{
+            width: 97%;
+            height: 8vh;
+            background-color: white;
+            border-radius: 12px;
+            margin-top: 7vh;
+        }
+        .sign{
+            width: 97%;
+            height: 8vh;
+            border: 2px solid white;
+            border-radius: 12px;
+            margin-top: 3vh;
+        }
+        .sign h1{
+            color: white;
+            font-size: 25px;
+            text-align: center;
+            margin-top: 1.5vh;
+        }
+        .big-box p{
+            color: white;
+            margin-top: 5vh;
+        }
+        .logo1{
+            width: 9%;
+            height: 3.7vh;
+            background-image: url(https://flaris.pl/wp-content/uploads/2022/06/logoFlarisSVG.svg);  
+            margin-left: 10%;
+            margin-top: -7vh;
+        }
+        .line{
+            width: 80%;
+            height: 0.2vh;
+            background-color: blueviolet;
+            margin-top: 5vh;
+            margin-left: 10%;
+        }
+        .contact p{
+            color: white;
+            margin-left: 10%;
+            margin-top: 4vh;
+        }
+        .icon2{
+            color: white;
+            margin-left: 81%;
+            margin-top: -2vh;
+        }
+        .icon2 i{
+            margin-left: 9%;
+        }
+</style>
+<body>
+    <div class="header">
+        <div class="header-logo"></div>
+        <div class="nav-bar-item"> 
+            <ul>
+                <li><a href="Aircraft.html">AIRCRAFT</a></li>
+                <li><a href="Piloting courses.html">PILOTING COURSES</a></li>
+                <li><a href="purchase.html">PURCHASE</a></li>
+                <li><a href="NEWS">NEWS</a></li>
+                <li><a href="OUR STORY">OUR STORY</a></li>
+                <li><a href="PRESS ROOM">PRESS ROOM</a></li>
+                <li><a href="CONTACT">CONTACT</a></li>
+            </ul>
+        </div>
+        <div class="icon">
+            <i class="fa-brands fa-facebook-f"></i>
+            <i class="fa-brands fa-youtube"></i>
+            <i class="fa-brands fa-instagram"></i>
+        </div>
+        <div class="flag"></div>
+    </div>    
+    <div class="purchase">
+        <h1>PURCHASE, LEASING, OR SHARING</h1>
+        <p>Choose your way of using the LAR 01</p>
+    </div>
+    <div class="flight">
+        <h1>AN EXCEPTIONAL Alternative</h1>
+        <p>Nowadays, time is extremely valuable. FLARIS LAR 1 goes to war with long and tiring travels and baggage claims. It is an answer to the challenges of modern transportation. It is an alternative to congested highways and cruise flights.</p>
+        <div class="pic1"></div>
+        <div class="text">
+            <h3>Independence</h3>
+            <div class="text2">
+                <pre>You gain a new dimension of freedom by investing
+in LAR 01. Thanks to its ability to operate on grass 
+airstrips, Flaris allows you to avoid large airports and get 
+closer to your destination point. There are over 10,000 
+aeroclubs and 45,000 grass airstrips in the world. Flaris 
+needs just 200 m of paved runway to takeoff and 25
+to land. We have 124 airstrips and 62 civilian airports 
+in Poland, according to the Register of Aerodromes and 
+Airstrips (ULC) as of the 5th of April 2019.</pre>
+            </div>
+        </div>
+    </div>
+    <div class="big_box">
+        <div class="sml_box">
+            <h3>The Earth becomes smaller</h3>
+            <p>Such flexibility is not achievable with any other jet aircraft in the world.</p>
+        </div>
+        <div class="sml_box2"></div>
+    </div>
+    <div class="big_box2">
+        <div class="sml_box3"></div>
+        <div class="sml_box4">
+            <h3>Economy</h3>
+            <p>LAR 01 is unparalleled in terms of purchase and exploitation costs. Operating cost: 1,2 $/nm, or 450 $/hour</p>
+        </div>
+    </div>
+    <div class="big_box3">
+        <div class="sml_box5">
+            <h3>Convenience</h3>
+            <p>LAR 01 meets the communication needs of the business world. It will quickly and comfortably get you to any destination. It is an option for private individuals who value their time and the comfort of travel as well. Taking off from aeroclub airstrips allows you to save the time spent on getting to the airport and customs procedures. You will also land closer to your destination.</p>
+        </div>
+        <div class="sml_box6"></div>
+    </div>
+    <div class="big_box4">
+        <div class="sml_box8"></div>
+        <div class="sml_box9">
+            <h1>PURCHASE</h1>
+            <p>Purchasing LAR 01 is the most complete and apparent way to own an aircraft. It is especially popular among corporate clientele, service groups and medium-sized companies, and individual clients. In many countries, such investment can be amortised through advantageous tax deductions.</p>
+            <div class="learn"><a href="Learn more">Learn more</a></div>
+        </div>
+        <div class="sml_box10">
+            <h1>LEASING</h1>
+            <p>A form of usage attractive to companies that do not want to or are not able to purchase a jet. Leasing allows using the LAR 01 in a periodic payment system. After a fixed period, it is possible to acquire the aircraft and include it into the assets of your company.</p>
+            <div class="more"><a href="Learn more">Learn more</a></div>
+        </div>
+        <div class="picture3"></div>
+        <div class="picture4"></div>
+        <div class="sml_box11">
+            <h1>RENTAL</h1>
+            <p>An ideal option for corporate and individual clients who only occasionally use private aircraft transport. It is possible to pilot the jet or use the services of professional pilots, depending on the qualifications of the client. In the latter case, rental resembles an air taxi service.</p>
+            <div class="lmore"><a href="Learn more">Learn more</a></div>
+        </div>
+    </div>
+    <div class="big_box5">
+        <div class="sml_box7"></div>
+        <h2>Fill out the contact form:</h2>
+        <input class="first" type="text" placeholder="First Name">
+        <input class="mail" type="text" placeholder="E-mail">
+        <input class="last" type="text" placeholder="Last name">
+        <input class="number" type="text" placeholder="Phone number">
+        <div class="sml11">
+            <h3>Are you a pilot?</h3>
+            <input class="mark" type="radio" name="no" id="">
+            <div class="mark1">
+                <p>Yes</p>
+            </div>        
+            <input class="mark2" type="radio" name="no" id="">
+            <div class="mark3">
+                <p>No</p>
+            </div>
+        </div>
+        <input class="qualification" type="text" placeholder="What are your qualifications">
+        <select class="like" name="" id="">
+            <option value="">Where would you like to operate the Flaris Aircraft?</option>
+            <option value="">Europe</option>
+            <option value="">North America</option>
+            <option value="">South America</option>
+            <option value="">Asia</option>
+            <option value="">Africa</option>
+            <option value="">Australia</option>
+        </select>   
+        <select class="intrested" name="" id="">
+            <option value="">Which purchase option are you intrested in?</option>
+            <option value="">Business customer Purchase</option>
+            <option value="">individual customer Purchase</option>
+            <option value="">Leasing</option>
+            <option value="">Shared ownership purchase</option>
+        </select>
+        <div class="sml15">
+            <input class="yours1" type="text" placeholder="Your message">
+            <button class="button5" type="button"><strong id="color_blue">Send</strong><i id="color_blue" class="fa-solid fa-angle-right"></i></button>    
+        </div>
+    </div>
+    <div class="contact">
+        <div class="row1">
+            <h1>Legal</h1>
+            <ul>
+                <li><a herf="GDPR">GDPR</a></li>
+                <li>Privacy policy</li>
+                <li>Cookies</li>
+            </ul>
+        </div>
+        <div class="row2">
+            <h1>About</h1>
+            <ul>
+                <li>Press Room</li>
+                <li>Manufacturer</li>
+            </ul>
+        </div>
+        <div class="row3">
+            <h1>Information</h1>
+            <ul>
+                <li>FAQ</li>
+                <li>News</li>
+            </ul>
+        </div>
+        <div class="big-box">
+            <h3>Sign up to our newsletter</h3>
+            <div class="email"></div>
+            <div class="sign">
+                <h1>Sign Up</h1>
+            </div>
+            <p>Form protected by reCAPTCHA and Google</p>
+        </div>
+        <div class="logo1"></div>
+        <div class="line"></div>
+        <p>© 2024 Clone Flaris. All rights reserved.</p>
+        <div class="icon2">
+            <i class="fa-brands fa-facebook-f"></i>
+            <i class="fa-brands fa-youtube"></i>
+            <i class="fa-brands fa-instagram"></i>
+        </div>
+    </div>
+</body>
+</html>
